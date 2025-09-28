@@ -1,0 +1,425 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  background: black;
+  height: 100%;
+  width: 100%;
+
+}
+
+
+body {
+  display: flex;
+  flex-direction: column; /* stack items vertically */
+  align-items: center; /* center horizontally */
+  justify-content: flex-start; /* start from top */
+  margin: 0;
+  background: rgba(46, 5, 59, 0.724); /* keep your purple bg */
+  overflow-y: auto; /* allow vertical scroll */
+  min-height: 100vh; /* make sure it fills screen */
+background-repeat: repeat;
+  background-size: cover;
+  position: relative;
+}
+ 
+
+.star {
+  position: absolute;
+  background: white;
+  border-radius: 50%;
+  width: 2px;
+  height: 2px;
+  animation: twinkle 2s infinite ease-in-out;
+  animation: rise 10s infinite ease-out;
+  filter: blur(1px);
+}
+
+@keyframes rise {
+  0% {
+    transform: translateY(0) scale(1) translateZ(0);
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    transform: translateY(-120vh) scale(1.2) translateZ(0);
+    opacity: 0;
+  }
+} 
+
+@media (max-width: 600px) {
+  body {
+    transform: scale(1.1); /* zoom slightly */
+    transform-origin: top center;
+  }
+}
+
+.pink-stars {
+  position: absolute;
+  background: rgb(202, 62, 191);
+  border-radius: 50%;
+  width: 3px;
+  height: 3px;
+  animation: twinkle 4s infinite ease-in-out;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.2; }
+  50% { opacity: 1; }
+}
+
+.card {
+  background-color: rgb(110, 29, 168); 
+  width: 299px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 20px rgb(161, 155, 155); /* Dim glow */
+  text-align: center;
+  color: #f0f0f0;
+  font-family: 'Dancing Script', cursive;
+  border: #f0f0f0 3px solid;
+  position: relative;
+  z-index: 2; /* Ensure card is above stars */
+  margin-bottom:  20px; /* Add margin */
+  margin-top: 3860px; /* Add margin */
+}
+
+.card2{
+  background-color: rgb(165, 150, 179); 
+  width: 299px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 20px rgb(255, 255, 255); /* Dim glow */
+  text-align: center;
+  color: #ffffff;
+  font-family: 'Dancing Script', cursive;
+  border: #f0f0f0 3px solid;
+  position: relative;
+  z-index: 2; /* Ensure card is above stars */
+  margin-bottom: 20px; /* Add margin for spacing */
+}
+.gradient-text {
+  background: linear-gradient(270deg, rgb(255, 255, 255), #f828ff, #ffffff);
+  background-size: 600% 600%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+  font-size: 1.5em;
+  animation: moveGradient 30s linear infinite;
+  hover {
+    animation-play-state: paused; /* Pause animation on hover */
+  }
+  cursor: default;
+}
+
+.gradient-text2 {
+  background: linear-gradient(270deg, rgb(133, 87, 176), #614d75, #ffffff);
+  background-size: 600% 600%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+  font-size: 1.5em;
+  animation: moveGradient 30s linear infinite;
+  hover {
+    animation-play-state: paused; /* Pause animation on hover */
+  }
+  cursor: default;
+} 
+
+@keyframes moveGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.card3{
+  background-color: rgb(156, 117, 224); 
+  width: 299px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 20px rgb(255, 255, 255); /* Dim glow */
+  text-align: center;
+  color: #ffffff;
+  font-family: 'Dancing Script', cursive;
+  border: #f0f0f0 3px solid;
+  position: relative;
+  margin-bottom: 20px; /* Add margin for spacing */
+  z-index: 2; /* Ensure card is above stars */
+}
+
+.card4{
+  background-color: rgb(14, 8, 8); 
+  width: 299px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 20px rgb(255, 255, 255); /* Dim glow */
+  text-align: center;
+  color: #ffffff;
+  font-family: 'Dancing Script', cursive;
+  border: #f0f0f0 3px solid;
+  position: relative;
+  z-index: 2; /* Ensure card is above stars */
+  margin-bottom: 20px; /* Add margin for spacing */
+}
+.gradient-text3 {
+  background: linear-gradient(270deg, rgb(182, 104, 255), #d667c5, #ffffff);
+  background-size: 600% 600%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+  font-size: 1.5em;
+  animation: moveGradient 30s linear infinite;
+  hover {
+    animation-play-state: paused; /* Pause animation on hover */
+  }
+  cursor: default;
+}
+
+.gradient-text4{
+  background: linear-gradient(270deg, rgb(155, 100, 80), rgb(70, 46, 36), #ffffff);
+  background-size: 600% 600%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+  font-size: 1.5em;
+  animation: moveGradient 30s linear infinite;
+  hover {
+    animation-play-state: paused; /* Pause animation on hover */
+  }
+  cursor: default;
+}
+
+@keyframes moveGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+} 
+
+.card5{
+  background-color: rgb(192, 187, 181); 
+  width: 299px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 20px rgb(255, 255, 255); /* Dim glow */
+  text-align: center;
+  color: #938d8d;
+  font-family: 'Dancing Script', cursive;
+  border: #f0f0f0 3px solid;
+  position: relative;
+  z-index: 2; /* Ensure card is above stars */
+  margin-bottom: 20px; /* Add margin for spacing */
+}
+
+.card6{
+  background-color: rgb(113, 113, 113); 
+  width: 299px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 20px rgb(255, 255, 255); /* Dim glow */
+  text-align: center;
+  color: #ffffff;
+  font-family: 'Dancing Script', cursive;
+  border: #f0f0f0 3px solid;
+  position: relative;
+  z-index: 2; /* Ensure card is above stars */
+  margin-bottom: 20px; /* Add margin for spacing */
+}
+
+.gradient-text5 {
+  background: linear-gradient(270deg, rgb(3, 3, 3), #242226, #e1dede);
+  background-size: 600% 600%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+  font-size: 1.5em;
+  animation: moveGradient 30s linear infinite;
+  hover {
+    animation-play-state: paused; /* Pause animation on hover */
+  }
+  cursor: default;
+}
+
+.gradient-text6{
+  background: linear-gradient(270deg, rgb(255, 1, 1), rgb(93, 4, 4), rgb(113, 113, 113));
+  background-size: 600% 600%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+  font-size: 1.5em;
+  animation: moveGradient 30s linear infinite;
+  hover {
+    animation-play-state: paused; /* Pause animation on hover */
+  }
+  cursor: default;
+}
+
+@keyframes moveGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+} 
+
+.card7{
+  background-color: rgb(191, 240, 89); 
+  width: 299px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 20px rgb(255, 255, 255); /* Dim glow */
+  text-align: center;
+  color: #ffffff;
+  font-family: 'Dancing Script', cursive;
+  border: #f0f0f0 3px solid;
+  position: relative;
+  z-index: 2; /* Ensure card is above stars */
+  margin-bottom: 20px; /* Add margin for spacing */
+}
+
+.card8{
+  background-color: rgb(187, 138, 98); 
+  width: 299px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 20px rgb(255, 255, 255); /* Dim glow */
+  text-align: center;
+  color: #ffffff;
+  font-family: 'Dancing Script', cursive;
+  border: #f0f0f0 3px solid;
+  position: relative;
+  z-index: 2; /* Ensure card is above stars */
+  margin-bottom: 20px; /* Add margin for spacing */
+}
+
+.card9{
+  background-color: rgb(221, 59, 108); 
+  width: 299px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 20px rgb(255, 255, 255); /* Dim glow */
+  text-align: center;
+  color: #ffffff;
+  font-family: 'Dancing Script', cursive;
+  border: #f0f0f0 3px solid;
+  position: relative;
+  z-index: 2; /* Ensure card is above stars */
+  margin-bottom: 20px; /* Add margin for spacing */
+}
+
+.gradient-text7{
+  background: linear-gradient(270deg, rgb(174, 255, 0), rgb(73, 92, 31), rgb(255, 255, 255));
+  background-size: 600% 600%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+  font-size: 1.5em;
+  animation: moveGradient 30s linear infinite;
+  hover {
+    animation-play-state: paused; /* Pause animation on hover */
+  }
+  cursor: default;
+}
+
+.gradient-text8{
+  background: linear-gradient(270deg, rgb(195, 153, 79), rgb(221, 203, 179), rgb(113, 113, 113));
+  background-size: 600% 600%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+  font-size: 1.5em;
+  animation: moveGradient 30s linear infinite;
+  hover {
+    animation-play-state: paused; /* Pause animation on hover */
+  }
+  cursor: default;
+}
+
+.gradient-text9{
+  background: linear-gradient(270deg, rgb(255, 1, 1), rgb(221, 59, 108), rgb(255, 255, 255));
+  background-size: 600% 600%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+  font-size: 1.5em;
+  animation: moveGradient 30s linear infinite;
+  hover {
+    animation-play-state: paused; /* Pause animation on hover */
+  }
+  cursor: default;
+}
+
+@keyframes moveGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+ 
+/* Card content */
+.card h1 {  
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}   
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: 'Dancing Script', cursive;
+  overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+
+
+.card-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.name {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #eee;
+}
+
+.description {
+  font-size: 1rem;
+  line-height: 1.4;
+}
